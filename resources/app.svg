@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Rusty PDF Converter">
+ <defs>
+ <linearGradient id="page" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6ebf3"/></linearGradient>
+ <linearGradient id="banner" x2=".5" y2="1"><stop stop-color="#ff8836"/><stop offset="1" stop-color="#cd3815"/></linearGradient>
+ </defs>
+ <rect x="30" y="27" width="155" height="203" rx="22" transform="rotate(-11 107 130)" fill="#28384b"/>
+ <rect x="45" y="15" width="156" height="218" rx="20" transform="rotate(-4 123 124)" fill="#8495ab"/>
+ <path d="M91 12H169L225 68V225Q225 244 205 244H91Q71 244 71 224V32Q71 12 91 12Z" fill="url(#page)" stroke="#253245" stroke-width="9"/>
+ <path d="M169 13V54Q169 68 183 68H224" stroke="#253245" stroke-width="9" fill="#ffc35c" stroke-linejoin="round"/>
+ <path d="M103 53H138M103 83H176" stroke="#798ba1" stroke-width="10" stroke-linecap="round"/>
+ <rect x="15" y="109" width="226" height="104" rx="19" fill="url(#banner)"/>
+ <path d="M43 193V130H70C101 130 101 174 70 174H59V193ZM59 144V160H68C80 160 80 144 68 144ZM103 130H126C169 130 169 193 126 193H103ZM119 144V179H126C147 179 147 144 126 144ZM168 193V130H213V144H184V156H208V170H184V193Z" fill="#fff" fill-rule="evenodd"/>
+</svg>

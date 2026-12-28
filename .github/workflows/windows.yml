@@ -1,0 +1,23 @@
+name: Windows
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check formatting
+        run: cargo fmt --check
+      - name: Lint
+        run: cargo clippy --locked --release --all-targets -- -D warnings
+      - name: Run unit and CLI tests
+        run: cargo test --release --locked
+      - name: Package portable app
+        shell: pwsh
+        run: .\build.ps1
+      - name: Build Windows installer and checksums
+        run: python scripts/package_windows.py

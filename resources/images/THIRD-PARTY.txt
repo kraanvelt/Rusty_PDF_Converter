@@ -1,0 +1,28 @@
+Optional native camera RAW support
+
+The optional local build uses raw_r.dll, the unmodified 64-bit LibRaw 0.22.2 library distributed with
+rawpy 0.28.0 for Windows. It is used through its C interface. This project
+does not link to the rawpy Python extension or require a Python runtime.
+
+The LibRaw licence is reproduced in LICENSE.LibRaw.txt, and the licence for
+the upstream wheel package in LICENSE.rawpy.txt. The DLL can be replaced by
+a compatible build of LibRaw. Keep the replacement's file name raw_r.dll
+and its runtime dependencies together in this directory. Verify your component
+sources, update the corresponding SHA-256 entries in TRUSTED_SHA256.txt in
+the source tree and rebuild the app. The executable checks the approved
+components before loading them. Windows system runtimes can also be used.
+
+LibRaw project and source
+https://www.libraw.org/
+https://github.com/LibRaw/LibRaw/tree/0.22.2
+https://github.com/letmaik/rawpy/tree/v0.28.0
+
+The Microsoft Visual C++ x64 runtime files msvcp140.dll, vcomp140.dll,
+vcruntime140.dll and vcruntime140_1.dll accompany LibRaw in the local build. They come from
+the Microsoft Visual Studio 18 VC145.CRT and VC145.OpenMP redistributable
+directories, version 14.52.37029.0, and retain their Microsoft terms.
+
+The source repository and standard public ZIP omit these DLLs.
+This directory is needed only for camera RAW input. All other picture
+decoders are compiled into the application or provided by Windows.
+
